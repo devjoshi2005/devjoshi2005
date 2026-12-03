@@ -37,7 +37,7 @@ Computer Science & Engineering undergraduate (Anna University, 2023–2027) buil
 - Normalizes Razorpay, PhonePe, and bank CSV statements using Spring Batch checkpointing and PostgreSQL `SKIP LOCKED`.
 - Async pipeline (`Next.js → Spring Boot → S3 → SQS`) processes **100K+ rows at ~850 rows/s** on an EC2 `t3.micro` with **~120ms p95** API query latency.
 
-### [DevSecOps Container Remediation Engine](https://github.com/devjoshi2005/Dev-Portfolio) & [GCP Zero Trust Reference](https://github.com/devjoshi2005/Dev-Portfolio)
+### [DevSecOps Container Remediation Engine](https://github.com/devjoshi2005/DevSecOps-Container-Remediation-Project) & [GCP Cloud Security Environment](https://github.com/devjoshi2005/Google-Cloud-Security-Environment)
 - **DevSecOps Pipeline:** 4-stage GitHub Actions workflow enforcing SonarQube (SAST), Trivy (SCA/container), OWASP ZAP (DAST), and Terraform IaC gates in **3.5 min/build**, paired with AWS Bedrock SARIF-to-patch synthesis (**2.3s/CVE**, **83.3% / 25/30** first-pass CI pass rate). *(Update links if hosted in dedicated repos.)*
 - **GCP Zero Trust & DLP:** Reference architecture across IAM, VPC isolation, Cloud Armor WAF, KMS encryption, and Cloud DLP PII/PCI redaction aligned to GDPR and DPDPA.
 

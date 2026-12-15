@@ -45,7 +45,7 @@ Computer Science & Engineering undergraduate (Anna University, 2023–2027) buil
 
 ## Open Source, Deployments & Freelance / Sprints
 
-- **Open Policy Agent (OPA — CNCF Graduated):** Contributed fixes and deterministic regression tests for AST negative-number text-location parsing and REPL implicit function body evaluation (`#9558`, `#9553`) in Go/Rego.
+- **Open Policy Agent (OPA - CNCF Graduated):** Contributed fixes and deterministic regression tests for AST negative-number text-location parsing and REPL implicit function body evaluation (`#9558`, `#9553`) in Go/Rego.
 - **Production Telemetry Deployment (The Nest School):** Instrumented Sentry observability across a Next.js admin portal and Expo mobile apps with real-time crash-rate, p95 latency (`>5,000 ms`), and failure-rate alert routing.
 - **Targeted Engineering Sprints & Roles:** Actively looking for **FDE, Cloud Security, Backend/SDE, and Applied AI** roles, and open to **scoped technical sprints** (MCP/RAG guardrails & evals, cloud/IAM & OPA hardening, backend/webhook/reconciliation reliability, or stabilizing AI-generated codebases). Reach out at `devvjoshi2005@gmail.com` or via [Calendly](https://calendly.com/devvjoshi/15min) once live.
 - **Problem Solving:** **997 LeetCode** problems solved (118 Hard, 665 Medium).
